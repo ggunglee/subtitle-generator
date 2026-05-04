@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube 영상에서 로컬 앱 열기</title>
+  <desc id="desc">YouTube 영상 페이지에서 YouTube Subtitle Translator 확장 프로그램을 열고 현재 URL을 로컬 앱으로 보내는 안내 그림</desc>
+  <rect width="760" height="430" fill="#f8fafc"/>
+  <rect x="28" y="38" width="704" height="354" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="28" y="38" width="704" height="42" rx="18" fill="#e2e8f0"/>
+  <rect x="78" y="50" width="410" height="20" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="96" y="65" font-family="Consolas, monospace" font-size="12" fill="#334155">youtube.com/watch?v=...</text>
+  <circle cx="642" cy="59" r="12" fill="#93c5fd"/>
+  <text x="636" y="64" font-family="Arial" font-size="13" font-weight="800" fill="#1e3a8a">YT</text>
+  <rect x="48" y="104" width="426" height="240" rx="14" fill="#fef3c7" stroke="#d6b673"/>
+  <path d="M80 290h362" stroke="#0f172a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="104" cy="316" r="17" fill="#0f172a"/>
+  <path d="M100 306l16 10-16 10z" fill="#fff"/>
+  <rect x="502" y="86" width="190" height="210" rx="12" fill="#faf5ff" stroke="#c4b5fd" stroke-width="2"/>
+  <circle cx="532" cy="116" r="16" fill="#93c5fd"/>
+  <text x="558" y="116" font-family="Malgun Gothic, Arial" font-size="15" font-weight="800" fill="#312e81">YouTube Subtitle</text>
+  <text x="558" y="137" font-family="Malgun Gothic, Arial" font-size="15" font-weight="800" fill="#312e81">Translator</text>
+  <rect x="520" y="160" width="154" height="34" rx="9" fill="#ffffff" stroke="#e9d5ff"/>
+  <text x="532" y="182" font-family="Malgun Gothic, Arial" font-size="11" font-weight="700" fill="#1f2937">현재 YouTube URL 확인</text>
+  <rect x="520" y="208" width="154" height="42" rx="10" fill="#4f46e5"/>
+  <text x="543" y="234" font-family="Malgun Gothic, Arial" font-size="14" font-weight="800" fill="#ffffff">현재 URL 열기</text>
+  <path d="M642 74v42" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/>
+  <path d="M626 108l16 16 16-16" fill="none" stroke="#ef4444" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="84" y="354" width="560" height="1" fill="#e2e8f0"/>
+  <text x="94" y="374" font-family="Malgun Gothic, Arial" font-size="15" fill="#475569">YouTube 영상 페이지에서 고정한 아이콘을 누르고 버튼을 클릭합니다.</text>
+</svg>

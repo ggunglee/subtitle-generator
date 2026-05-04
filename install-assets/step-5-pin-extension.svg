@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+  <title id="title">확장 프로그램 고정</title>
+  <desc id="desc">Chrome 확장 프로그램 메뉴에서 YouTube Subtitle Translator Launcher를 고정하는 안내 그림</desc>
+  <rect width="760" height="430" fill="#f8fafc"/>
+  <rect x="44" y="48" width="672" height="334" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="44" y="48" width="672" height="50" rx="18" fill="#e2e8f0"/>
+  <rect x="86" y="62" width="430" height="24" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <text x="104" y="79" font-family="Consolas, monospace" font-size="14" fill="#334155">youtube.com/watch...</text>
+  <circle cx="590" cy="74" r="14" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="583" y="80" font-family="Arial" font-size="12" font-weight="800" fill="#334155">EXT</text>
+  <path d="M590 98v34" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/>
+  <path d="M574 124l16 16 16-16" fill="none" stroke="#ef4444" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="384" y="132" width="286" height="190" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="410" y="166" font-family="Malgun Gothic, Arial" font-size="18" font-weight="800" fill="#111827">확장 프로그램</text>
+  <rect x="410" y="190" width="224" height="56" rx="10" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <circle cx="436" cy="218" r="13" fill="#93c5fd"/>
+  <text x="460" y="213" font-family="Malgun Gothic, Arial" font-size="13" font-weight="800" fill="#312e81">YouTube Subtitle</text>
+  <text x="460" y="232" font-family="Malgun Gothic, Arial" font-size="13" font-weight="800" fill="#312e81">Translator Launcher</text>
+  <path d="M612 207l16 16m-16 0l16-16m-8 16v18" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <rect x="94" y="170" width="238" height="104" rx="14" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="118" y="208" font-family="Malgun Gothic, Arial" font-size="18" font-weight="800" fill="#1e40af">퍼즐 아이콘 클릭</text>
+  <text x="118" y="238" font-family="Malgun Gothic, Arial" font-size="15" fill="#1d4ed8">고정핀을 켜면 주소창 옆에</text>
+  <text x="118" y="262" font-family="Malgun Gothic, Arial" font-size="15" fill="#1d4ed8">확장 아이콘이 계속 보입니다.</text>
+</svg>
