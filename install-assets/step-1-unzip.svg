@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+  <title id="title">압축 풀기</title>
+  <desc id="desc">YouTube Subtitle Translator Package zip 파일을 압축 풀어 폴더를 여는 안내 그림</desc>
+  <rect width="760" height="430" fill="#f8fafc"/>
+  <rect x="54" y="48" width="652" height="334" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="54" y="48" width="652" height="46" rx="18" fill="#e2e8f0"/>
+  <text x="84" y="78" font-family="Malgun Gothic, Arial" font-size="18" font-weight="700" fill="#1e293b">파일 탐색기</text>
+  <rect x="92" y="128" width="232" height="180" rx="14" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
+  <path d="M132 166h118l34 34v70H132z" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+  <path d="M250 166v34h34" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+  <text x="118" y="332" font-family="Malgun Gothic, Arial" font-size="18" font-weight="700" fill="#1e293b">Package.zip</text>
+  <path d="M342 218h86" stroke="#2563eb" stroke-width="8" stroke-linecap="round"/>
+  <path d="M414 184l48 38-48 38" fill="none" stroke="#2563eb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="484" y="128" width="184" height="180" rx="14" fill="#ecfdf5" stroke="#22c55e" stroke-width="2"/>
+  <path d="M520 184h50l16 20h50v70H520z" fill="#bbf7d0" stroke="#15803d" stroke-width="3" stroke-linejoin="round"/>
+  <text x="502" y="332" font-family="Malgun Gothic, Arial" font-size="18" font-weight="700" fill="#1e293b">Package 폴더</text>
+  <rect x="96" y="356" width="568" height="1" fill="#e2e8f0"/>
+  <text x="103" y="368" font-family="Malgun Gothic, Arial" font-size="16" fill="#475569">우클릭 → 모두 추출 → 폴더 열기</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+  <title id="title">프로토콜 등록</title>
+  <desc id="desc">register_yst_protocol 파일을 실행해 yst 프로토콜을 등록하는 안내 그림</desc>
+  <rect width="760" height="430" fill="#f8fafc"/>
+  <rect x="54" y="48" width="300" height="310" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="78" y="86" width="228" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="94" y="121" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#1d4ed8">register_yst_protocol.bat</text>
+  <path d="M306 114h92" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/>
+  <path d="M388 82l42 34-42 34" fill="none" stroke="#2563eb" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="438" y="74" width="270" height="210" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="438" y="74" width="270" height="36" rx="14" fill="#1e293b"/>
+  <circle cx="462" cy="92" r="6" fill="#ef4444"/>
+  <circle cx="482" cy="92" r="6" fill="#f59e0b"/>
+  <circle cx="502" cy="92" r="6" fill="#22c55e"/>
+  <text x="462" y="146" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0">&gt; yst:// protocol registered</text>
+  <text x="462" y="178" font-family="Consolas, monospace" font-size="14" fill="#93c5fd">YouTube Subtitle Translator.exe</text>
+  <text x="462" y="226" font-family="Consolas, monospace" font-size="16" fill="#bbf7d0">Press any key to continue...</text>
+  <rect x="88" y="192" width="220" height="104" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="110" y="228" font-family="Malgun Gothic, Arial" font-size="18" font-weight="700" fill="#92400e">더블클릭</text>
+  <text x="110" y="258" font-family="Malgun Gothic, Arial" font-size="15" fill="#92400e">위치가 자동 등록됩니다</text>
+  <text x="110" y="282" font-family="Malgun Gothic, Arial" font-size="15" fill="#92400e">검은 창 메시지를 확인하세요</text>
+</svg>
