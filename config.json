@@ -1,0 +1,18 @@
+{
+  "grouping": {
+    "max_gap_sec": 1.2,
+    "max_duration_sec": 12.0,
+    "max_chars": 120,
+    "prefer_sentence_final_punctuation": true,
+    "dedupe_identical_consecutive_cues": true
+  },
+  "translation": {
+    "provider": "google",
+    "target_language": "ko"
+  },
+  "export": {
+    "default_format": "txt",
+    "default_translation_mode": "bilingual_source_ko",
+    "default_output_mode": "raw_cue"
+  }
+}

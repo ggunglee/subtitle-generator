@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Subtitle Translator 설치방법</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f8fb;
+        --paper: #ffffff;
+        --ink: #18212f;
+        --muted: #5e6b7d;
+        --line: #d9e0ea;
+        --accent: #2563eb;
+        --accent-soft: #dbeafe;
+        --ok: #15803d;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Malgun Gothic", "Apple SD Gothic Neo", Arial, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+      }
+
+      main {
+        width: min(1220px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 34px 0 48px;
+      }
+
+      header {
+        margin-bottom: 24px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 30px;
+        letter-spacing: 0;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .notice {
+        margin: 18px 0 28px;
+        padding: 14px 16px;
+        border: 1px solid var(--line);
+        border-left: 5px solid var(--accent);
+        border-radius: 8px;
+        background: var(--paper);
+      }
+
+      .steps {
+        display: grid;
+        gap: 18px;
+      }
+
+      article {
+        display: grid;
+        grid-template-columns: minmax(400px, 0.9fr) minmax(480px, 1.1fr);
+        gap: 22px;
+        align-items: start;
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--paper);
+      }
+
+      .step-text {
+        display: grid;
+        gap: 10px;
+      }
+
+      .badge {
+        display: inline-grid;
+        place-items: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #ffffff;
+        font-weight: 800;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 21px;
+        letter-spacing: 0;
+        word-break: keep-all;
+        overflow-wrap: normal;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+        color: var(--muted);
+        word-break: keep-all;
+        overflow-wrap: break-word;
+      }
+
+      code {
+        padding: 2px 5px;
+        border-radius: 5px;
+        background: var(--accent-soft);
+        color: #1d4ed8;
+        font-family: Consolas, "Courier New", monospace;
+        word-break: break-all;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #ffffff;
+      }
+
+      footer {
+        margin-top: 24px;
+        padding: 16px;
+        border-radius: 8px;
+        background: #ecfdf5;
+        color: #14532d;
+      }
+
+      @media (max-width: 800px) {
+        main {
+          width: min(100% - 24px, 1220px);
+          padding-top: 22px;
+        }
+
+        article {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>YouTube Subtitle Translator 설치방법</h1>
+        <p>처음 사용하는 분은 아래 6단계를 순서대로 따라 하면 됩니다.</p>
+      </header>
+
+      <section class="notice">
+        <p>
+          압축을 푼 폴더는 설치 후에도 삭제하거나 이동하지 마세요.
+          Chrome 확장 프로그램과 <code>yst://</code> 연결이 이 폴더 안의 파일을 사용합니다.
+        </p>
+      </section>
+
+      <section class="steps" aria-label="설치 단계">
+        <article>
+          <div class="step-text">
+            <span class="badge">1</span>
+            <h2>압축 풀기</h2>
+            <ul>
+              <li><code>YouTube Subtitle Translator Package.zip</code> 파일을 우클릭합니다.</li>
+              <li><strong>모두 추출</strong> 또는 <strong>압축 풀기</strong>를 선택합니다.</li>
+              <li>추출된 <code>YouTube Subtitle Translator Package</code> 폴더를 엽니다.</li>
+            </ul>
+          </div>
+          <img src="install-assets/step-1-unzip.svg" alt="압축 파일을 풀어 패키지 폴더를 여는 그림">
+        </article>
+
+        <article>
+          <div class="step-text">
+            <span class="badge">2</span>
+            <h2>앱 위치 등록하기</h2>
+            <ul>
+              <li><code>register_yst_protocol.bat</code>을 더블클릭합니다.</li>
+              <li>검은 창에 <code>yst:// protocol registered</code>가 보이면 등록 완료입니다.</li>
+              <li>이 과정은 Chrome 확장 프로그램이 로컬 앱을 열 수 있게 연결합니다.</li>
+            </ul>
+          </div>
+          <img src="install-assets/step-2-register.svg" alt="register_yst_protocol 파일을 실행하고 등록 완료 메시지를 확인하는 그림">
+        </article>
+
+        <article>
+          <div class="step-text">
+            <span class="badge">3</span>
+            <h2>Chrome 개발자 모드 열기</h2>
+            <ul>
+              <li>Chrome 주소창에 <code>chrome://extensions</code>를 입력합니다.</li>
+              <li>오른쪽 위의 <strong>개발자 모드</strong> 스위치를 켭니다.</li>
+            </ul>
+          </div>
+          <img src="install-assets/step-3-developer-mode.svg" alt="Chrome 확장 프로그램 페이지에서 개발자 모드를 켜는 그림">
+        </article>
+
+        <article>
+          <div class="step-text">
+            <span class="badge">4</span>
+            <h2>확장 프로그램 폴더 등록하기</h2>
+            <ul>
+              <li><strong>압축해제된 확장 프로그램을 로드합니다</strong>를 클릭합니다.</li>
+              <li>패키지 안의 <code>chrome-extension</code> 폴더를 선택합니다.</li>
+              <li>zip 파일이 아니라 <code>chrome-extension</code> 폴더를 선택해야 합니다.</li>
+            </ul>
+          </div>
+          <img src="install-assets/step-4-load-extension.svg" alt="chrome-extension 폴더를 Chrome 확장 프로그램으로 등록하는 그림">
+        </article>
+
+        <article>
+          <div class="step-text">
+            <span class="badge">5</span>
+            <h2>확장 프로그램 고정하기</h2>
+            <ul>
+              <li>Chrome 오른쪽 위의 퍼즐 모양 아이콘을 클릭합니다.</li>
+              <li><strong>YouTube Subtitle Translator Launcher</strong> 옆 고정핀을 켭니다.</li>
+              <li>주소창 옆에 아이콘이 보이면 준비 완료입니다.</li>
+            </ul>
+          </div>
+          <img src="install-assets/step-5-pin-extension.svg" alt="Chrome 확장 프로그램 메뉴에서 YouTube Subtitle Translator를 고정하는 그림">
+        </article>
+
+        <article>
+          <div class="step-text">
+            <span class="badge">6</span>
+            <h2>YouTube 영상에서 열기</h2>
+            <ul>
+              <li>YouTube 영상 페이지를 엽니다.</li>
+              <li>고정한 확장 프로그램 아이콘을 클릭합니다.</li>
+              <li><strong>현재 URL을 로컬 앱으로 열기</strong>를 누릅니다.</li>
+            </ul>
+          </div>
+          <img src="install-assets/step-6-open-youtube.svg" alt="YouTube 영상 페이지에서 확장 프로그램으로 현재 URL을 로컬 앱에 보내는 그림">
+        </article>
+      </section>
+
+      <footer>
+        설치가 끝난 뒤에는 YouTube 영상 페이지에서 확장 프로그램을 열고
+        <strong>현재 URL을 로컬 앱으로 열기</strong>를 누르면 됩니다.
+      </footer>
+    </main>
+  </body>
+</html>
