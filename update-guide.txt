@@ -1,0 +1,71 @@
+YouTube Subtitle Translator 업데이트 안내
+
+1. 프로그램 안에서 자동 업데이트하기
+
+- YouTube Subtitle Translator.exe를 실행하면 GitHub 최신 릴리즈를 조용히 확인합니다.
+- 새 버전이 있으면 "새 업데이트" 창이 뜹니다.
+- "Yes"를 누르면 업데이터가 열리고, 현재 프로그램은 자동으로 닫힙니다.
+- Windows SmartScreen이 뜨면 "추가 정보"를 누른 뒤 "실행"을 허용하면 됩니다.
+- 업데이트가 끝나면 기존처럼 아래 파일을 실행하면 됩니다.
+
+YouTube Subtitle Translator Package
+  YouTube Subtitle Translator
+    YouTube Subtitle Translator.exe
+
+
+2. 수동으로 업데이트하기
+
+자동 업데이트가 실패하거나 인터넷 연결이 불안정하면 수동 업데이트도 가능합니다.
+
+- 최신 YouTube Subtitle Translator Updater.exe를 받습니다.
+- 기존 YouTube Subtitle Translator Package 폴더 안에 넣습니다.
+- YouTube Subtitle Translator.exe를 모두 닫습니다.
+- YouTube Subtitle Translator Updater.exe를 더블클릭합니다.
+- "업데이트 완료!"가 보이면 끝입니다.
+
+올바른 위치 예시:
+
+YouTube Subtitle Translator Package
+  YouTube Subtitle Translator Updater.exe
+  chrome-extension
+  YouTube Subtitle Translator
+  register_yst_protocol.bat
+  register_yst_protocol.ps1
+
+
+3. 보존되는 파일
+
+업데이트해도 아래 파일과 폴더는 지워지지 않습니다.
+
+- exports 폴더
+- config.json
+- Gemini API 키와 사용량 기록
+- 번역 캐시
+- 출력 폴더 기억 같은 사용자 설정
+
+
+4. 브라우저 확장 프로그램 새로고침
+
+확장 프로그램 내용이 바뀐 업데이트라면 브라우저에서 확장 프로그램을 새로고침해야 합니다.
+
+Chrome:
+- 주소창에 chrome://extensions 입력
+- YouTube Subtitle Translator Launcher 찾기
+- 새로고침 아이콘 클릭
+
+Whale:
+- 주소창에 whale://extensions 입력
+- YouTube Subtitle Translator Launcher 찾기
+- 새로고침 아이콘 클릭
+
+
+5. 오류가 날 때
+
+"파일을 사용할 수 없습니다" 또는 "Permission denied"가 나오면:
+
+- YouTube Subtitle Translator.exe를 닫습니다.
+- exports 폴더 창이 열려 있으면 닫습니다.
+- 브라우저 확장 프로그램 관리 페이지가 열려 있으면 잠시 닫습니다.
+- Updater.exe를 다시 실행합니다.
+
+그래도 안 되면 기존 폴더 전체를 다른 위치에 백업한 뒤 최신 Package ZIP을 새로 풀어 설치해도 됩니다.

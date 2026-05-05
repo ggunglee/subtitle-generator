@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "YouTube Subtitle Translator Launcher",
   "description": "현재 YouTube URL을 로컬 YouTube Subtitle Translator 앱으로 보냅니다.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "action": {
     "default_popup": "src/popup.html",
     "default_title": "YouTube Subtitle Translator"

@@ -72,6 +72,18 @@ p {
   gap: 9px;
 }
 
+.geminiControls {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 9px;
+  align-items: end;
+  margin-top: 9px;
+}
+
+.geminiControls[hidden] {
+  display: none;
+}
+
 label {
   display: flex;
   flex-direction: column;
@@ -104,6 +116,15 @@ button {
 button:disabled {
   cursor: wait;
   opacity: 0.58;
+}
+
+.linkButton {
+  min-height: 32px;
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+  color: var(--purple-dark);
+  background: white;
+  font-size: 11px;
 }
 
 .primary {

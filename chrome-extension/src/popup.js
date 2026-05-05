@@ -1,10 +1,12 @@
 const elements = {
   openLocal: document.querySelector("#openLocal"),
-  videoTitle: document.querySelector("#videoTitle"),
-  status: document.querySelector("#status")
+  status: document.querySelector("#status"),
+  trackSummary: document.querySelector("#trackSummary"),
+  videoTitle: document.querySelector("#videoTitle")
 };
 
 elements.openLocal.addEventListener("click", openLocalApp);
+
 loadCurrentTabTitle().catch((error) => {
   setStatus(error.message);
 });
@@ -19,7 +21,7 @@ async function openLocalApp() {
 
     const protocolUrl = `yst://open?url=${encodeURIComponent(tab.url)}`;
     await chrome.tabs.update(tab.id, { url: protocolUrl });
-    setStatus("로컬 앱 열기 요청을 보냈습니다. Chrome 확인창이 뜨면 허용해주세요.");
+    setStatus("자막 생성기로 URL을 보냈습니다. 확인창이 뜨면 허용해주세요.");
   } catch (error) {
     setStatus(`오류: ${error.message}`);
   } finally {
@@ -32,6 +34,7 @@ async function loadCurrentTabTitle() {
   elements.videoTitle.textContent = tab.title || "YouTube Subtitle Translator";
   if (!isYouTubeUrl(tab.url)) {
     setStatus("YouTube 영상 페이지에서 버튼을 눌러주세요.");
+    elements.trackSummary.textContent = "현재 탭은 YouTube 영상 페이지가 아닙니다.";
   }
 }
 

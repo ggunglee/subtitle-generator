@@ -3,6 +3,7 @@ from yt_subtitle_aligner.core.models import Segment, TimeRange
 from yt_subtitle_aligner.services.processing import (
     filter_segments_by_time_range,
     group_segments_into_sentences,
+    normalize_segments,
 )
 
 
@@ -51,3 +52,15 @@ def test_group_segments_merges_close_cues() -> None:
 def test_filter_segments_by_time_range_keeps_overlap() -> None:
     filtered = filter_segments_by_time_range(_segments(), TimeRange(start_sec=11.5, end_sec=15.2))
     assert [segment.segment_id for segment in filtered] == [32, 33]
+
+
+def test_normalize_segments_drops_non_speech_cues() -> None:
+    segments = [
+        Segment(1, 0.0, 1.0, "[ Music stops ]", "[ Music stops ]"),
+        Segment(2, 1.0, 2.0, "hello", "Hello there."),
+        Segment(3, 2.0, 3.0, "(applause)", "(applause)"),
+    ]
+
+    normalized = normalize_segments(segments)
+
+    assert [segment.source_text_display for segment in normalized] == ["Hello there."]

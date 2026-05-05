@@ -94,6 +94,9 @@ class ProcessRequest:
     time_range: TimeRange = field(default_factory=TimeRange)
     translation_provider: str = "google"
     target_language: str = "ko"
+    translation_api_key: str = ""
+    gemini_daily_char_budget: int = 200_000
+    gemini_batch_char_limit: int = 12_000
     source_reference_text: str = ""
 
 
@@ -104,6 +107,20 @@ class ProcessResult:
     track: SubtitleTrack
     segments: list[Segment]
     output_path: Path
+
+
+@dataclass(slots=True)
+class GeminiEstimate:
+    video_id: str
+    video_title: str
+    track: SubtitleTrack
+    segment_count: int
+    estimated_chars: int
+    used_chars: int
+    daily_budget: int
+    remaining_chars_after: int
+    exceeds_budget: bool
+    source_preview: str = ""
 
 
 OUTPUT_MODE_LABELS: dict[str, str] = {

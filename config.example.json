@@ -8,7 +8,10 @@
   },
   "translation": {
     "provider": "google",
-    "target_language": "ko"
+    "target_language": "ko",
+    "gemini_model": "gemini-2.5-flash-lite",
+    "gemini_daily_char_budget": 200000,
+    "gemini_batch_char_limit": 12000
   },
   "export": {
     "default_format": "txt",

@@ -62,6 +62,16 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+## 기존 ZIP 사용자 업데이트
+
+이미 `YouTube Subtitle Translator Package` 폴더를 받아 사용 중인 사람은
+`YouTube Subtitle Translator Updater.exe` 하나만 기존 패키지 폴더 안에 넣고 실행하면 됩니다.
+
+업데이트 exe는 최신 패키지 ZIP을 내부에 포함하고 있어 GitHub나 인터넷 연결 없이 기존 폴더를 덮어씁니다.
+`exports`, `config.json`, Gemini 사용량 기록, 번역 캐시, 사용자 설정은 보존됩니다.
+
+자세한 순서는 [update-guide.txt](update-guide.txt)를 참고하세요.
+
 ## 설정
 
 기본적으로 `config.json`이 없으면 내장 기본값을 사용합니다.
@@ -74,6 +84,21 @@ pip install -r requirements.txt
 
 기본 번역 provider는 `google`입니다.
 네트워크 의존성을 피하고 싶으면 `mock`으로 바꿀 수 있습니다.
+
+## 고품질 Gemini 번역 모드
+
+기본 무료 번역은 별도 설정 없이 계속 사용할 수 있습니다.
+문맥을 더 잘 반영한 번역이 필요하면 앱 화면의 `번역 엔진`에서 `고품질 Gemini`를 선택합니다.
+
+1. `무료 Gemini API 키 받기`를 눌러 Google AI Studio API 키 페이지를 엽니다.
+2. 본인 Google 계정으로 API 키를 만든 뒤 복사합니다.
+3. 앱의 `Gemini 키` 칸에 붙여넣습니다.
+4. 번역 모드를 `한국어` 또는 `원문-한국어 병기`로 두고 실행합니다.
+
+Gemini API 무료 tier는 Google 정책과 사용량 제한을 따릅니다. 키가 없거나 제한에 걸리면 기존 기본 번역을 사용하세요.
+앱은 오늘 이 프로그램에서 Gemini로 보낸 추정 글자 수를 로컬에 기록하고, 설정된 안전 예산 대비 남은 분량을 화면에 보여줍니다.
+실제 Google 계정 quota를 직접 조회하는 값은 아니므로 AI Studio의 사용량/제한 화면과 다를 수 있습니다.
+긴 자막은 한 번에 보내지 않고 여러 묶음으로 자동 분할해 번역합니다.
 
 ## 실행
 
@@ -166,17 +191,7 @@ pytest
 - raw cue / plain text 번역은 먼저 문장 단위로 잠시 묶어 문맥을 반영한 뒤, 다시 원래 cue 경계에 맞게 분배합니다.
 - 중단 버튼은 현재 단계가 끝나는 즉시 작업을 멈추는 cooperative cancel 방식입니다.
 
-## 샘플 출력
+## 배포
 
-샘플 파일:
-- [raw_bilingual.txt](samples/exports/raw_bilingual.txt)
-- [grouped_bilingual.srt](samples/exports/grouped_bilingual.srt)
-
-## 다음 단계 TODO
-
-- 번역 provider 추가 선택 UI
-- 자막 트랙 메타데이터 더 자세히 표시
-- cue-level / grouped-level 비교 미리보기 개선
-- 실패한 개별 세그먼트 재시도 전략
-- PyInstaller 빌드 스크립트 추가
-- 저장 파일명 커스터마이즈
+배포용 파일은 로컬 빌드 후 `dist/YouTube Subtitle Translator Package.zip`에 생성됩니다.
+GitHub 릴리즈에 이 ZIP을 첨부하면 설치된 앱이 자동 업데이트 대상으로 인식합니다.

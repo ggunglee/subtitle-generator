@@ -21,6 +21,14 @@ class _WordToken:
 
 
 _SENTENCE_ENDINGS = (".", "!", "?", "…")
+_NON_SPEECH_CUE_RE = re.compile(
+    r"^\s*[\[(]\s*(?:"
+    r"music|applause|laughter|laughs|laughing|cheers|booing|silence|"
+    r"inaudible|crosstalk|crowd|audience|music stops|music playing|"
+    r"박수|웃음|음악|환호|야유|침묵"
+    r")[^\])]*[\])]\s*$",
+    re.IGNORECASE,
+)
 
 
 def filter_segments_by_time_range(segments: list[Segment], time_range: TimeRange) -> list[Segment]:
@@ -50,6 +58,8 @@ def normalize_segments(
     for segment in segments:
         display_text = normalize_subtitle_text(segment.source_text_display or segment.source_text_raw)
         if not display_text:
+            continue
+        if _is_non_speech_cue(display_text):
             continue
 
         if dedupe_identical_consecutive_cues and is_obvious_duplicate(previous_text, display_text):
@@ -178,15 +188,22 @@ def merge_segments(segments: list[Segment], mode: str = "sentence_grouped") -> S
 
     raw_text = "\n".join(item.source_text_raw for item in segments)
     display_text = " ".join(item.source_text_display for item in segments).strip()
+    ko_text = " ".join(item.ko_text or "" for item in segments).strip() or None
     return Segment(
         segment_id=first.segment_id,
         start_sec=first.start_sec,
         end_sec=last.end_sec,
         source_text_raw=raw_text,
         source_text_display=display_text,
+        ko_text=ko_text,
         source_cue_ids=source_cue_ids,
         mode=mode,
     )
+
+
+def _is_non_speech_cue(text: str) -> bool:
+    compact = normalize_subtitle_text(text)
+    return bool(_NON_SPEECH_CUE_RE.match(compact))
 
 
 def _word_tokens(text: str) -> list[_WordToken]:

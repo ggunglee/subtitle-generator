@@ -29,7 +29,7 @@ def main() -> int:
     app = QApplication(sys.argv)
     icon_path = get_resource_root() / "design" / "app_icon.ico"
     if not icon_path.exists():
-        icon_path = get_resource_root() / "디자인 파일" / "자막 생성기 아이콘.ico"
+        icon_path = get_resource_root() / "build_assets" / "design" / "app_icon.ico"
     if icon_path.exists():
         app.setWindowIcon(QIcon(str(icon_path)))
     apply_app_theme(app)

@@ -1,7 +1,10 @@
-from yt_subtitle_aligner.core.errors import OperationCancelledError
+from yt_subtitle_aligner.core.errors import OperationCancelledError, TranslationError
 from yt_subtitle_aligner.core.models import Segment
 from yt_subtitle_aligner.services.translation import (
     SegmentTranslator,
+    estimate_gemini_request_chars,
+    get_gemini_usage_summary,
+    record_gemini_usage,
     _translation_grouping_settings,
     split_translated_text_by_segments,
 )
@@ -59,6 +62,37 @@ def test_translation_can_be_cancelled() -> None:
         pass
     else:  # pragma: no cover
         raise AssertionError("expected OperationCancelledError")
+
+
+def test_gemini_translation_requires_api_key() -> None:
+    translator = SegmentTranslator(batch_size=1)
+
+    try:
+        translator.translate_segments(
+            _segments(),
+            provider="gemini",
+            api_key="",
+        )
+    except TranslationError as exc:
+        assert "Gemini API 키" in str(exc)
+    else:  # pragma: no cover
+        raise AssertionError("expected TranslationError")
+
+
+def test_gemini_usage_summary_tracks_today(monkeypatch, tmp_path) -> None:
+    monkeypatch.setenv("LOCALAPPDATA", str(tmp_path))
+
+    assert get_gemini_usage_summary(100).used_chars == 0
+    record_gemini_usage(35)
+    summary = get_gemini_usage_summary(100)
+
+    assert summary.used_chars == 35
+    assert summary.remaining_chars == 65
+    assert summary.percent_used == 35
+
+
+def test_gemini_request_estimate_includes_prompt_overhead() -> None:
+    assert estimate_gemini_request_chars(["abc", "defgh"]) > 8
 
 
 def test_split_translated_text_by_segments_preserves_flow_better() -> None:
